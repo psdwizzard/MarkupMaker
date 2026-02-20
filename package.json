@@ -1,0 +1,10 @@
+{
+  "name": "markupmaker",
+  "version": "1.0.0",
+  "description": "Matrix-themed markdown editor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

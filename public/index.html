@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MarkupMaker</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="app">
+      <header class="app__header">
+        <div>
+          <h1>MarkupMaker</h1>
+          <p>Write in Markdown, copy clean, stay in the glow.</p>
+        </div>
+        <div class="header-actions">
+          <input type="file" id="open-file" accept=".md,text/markdown,text/plain" hidden />
+          <button class="btn" id="open">Open</button>
+          <button class="btn" id="save">Save</button>
+          <button class="btn" id="save-as">Save As</button>
+          <button class="btn btn--primary" id="copy">Copy Markdown</button>
+        </div>
+      </header>
+
+      <section class="toolbar" aria-label="Editor toolbar">
+        <button class="btn" data-action="h1">H1</button>
+        <button class="btn" data-action="h2">H2</button>
+        <button class="btn" data-action="h3">H3</button>
+        <button class="btn" data-action="bold">Bold</button>
+        <button class="btn" data-action="italic">Italic</button>
+        <button class="btn" data-action="code">Code</button>
+        <button class="btn" data-action="codeblock">Code Block</button>
+        <button class="btn" data-action="quote">Quote</button>
+        <button class="btn" data-action="ul">Bullets</button>
+        <button class="btn" data-action="ol">Numbers</button>
+        <button class="btn" data-action="link">Link</button>
+        <button class="btn" data-action="image">Image</button>
+        <button class="btn" data-action="hr">Rule</button>
+      </section>
+
+      <section class="editor-shell">
+        <div
+          id="editor"
+          class="editor"
+          contenteditable="true"
+          spellcheck="true"
+          aria-label="Markdown editor"
+        ></div>
+        <aside class="stats">
+          <div class="stat">
+            <span>Words</span>
+            <strong id="word-count">0</strong>
+          </div>
+          <div class="stat">
+            <span>Chars</span>
+            <strong id="char-count">0</strong>
+          </div>
+          <div class="stat">
+            <span>Hint</span>
+            <strong>Ctrl/Cmd+C copies</strong>
+          </div>
+        </aside>
+      </section>
+
+      <footer class="app__footer">
+        <span>Matrix mode: engaged</span>
+        <span>Markdown output = editor text</span>
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
